@@ -81,6 +81,19 @@ A few decisions that are not obvious from the code:
 - **Goal progress is a shared helper.** `goalProgress` guards against a zero
   target so it returns `0` rather than `NaN`.
 
+## Documentation
+
+| Document | What it covers |
+| --- | --- |
+| [Architecture](docs/ARCHITECTURE.md) | Layers, state management, persistence, key flows |
+| [Getting started](docs/GETTING-STARTED.md) | Install, run, first launch, troubleshooting |
+| [Development](docs/DEVELOPMENT.md) | Conventions, Dart style, schema changes |
+| [Testing](docs/TESTING.md) | The testing plan and where the first tests should go |
+| [Configuration](docs/CONFIGURATION.md) | Preference keys, schema versions, backup format |
+| [Security](docs/SECURITY.md) | Threat model, what is protected, pre-release items |
+| [Contributing](CONTRIBUTING.md) | How to open a pull request |
+| [Changelog](CHANGELOG.md) | What each release changed |
+
 ## Tech stack
 
 | Concern | Choice |
